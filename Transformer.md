@@ -1,4 +1,4 @@
-# 개요
+# Concept
 - 기존 RNN 기반의 순차적 학습 구조에서 탈피.
 - 오직 Attention만을 사용하여(Attention is all you need) 병렬 처리가 가능하도록 하였음.
 
